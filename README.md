@@ -43,7 +43,7 @@ All languages of the game. More can be added as a file in `Translations`, the En
 Most translations were made with the help of AI, corrections are welcome.
 
 ## Status
-1.0.0, prepared, not released yet. Changes: see CHANGELOG.md.
+1.0.0, see [CHANGELOG.md](CHANGELOG.md).
 
 ## Build
 Requires the Cities: Skylines II modding toolchain (installed from the game's options).

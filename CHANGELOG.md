@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 (not released yet)
+## 1.0.0 - first release (2026-12-22)
 First release.
 - Six switches: hail storms, thunderstorms, tornadoes, forest fires, building fires and car accidents.
 - A hail storm, thunderstorm or tornado that is already running ends when it is switched off.
