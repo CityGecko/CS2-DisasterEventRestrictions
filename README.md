@@ -3,7 +3,7 @@ Parts of this mod were developed with the help of AI (Claude by Anthropic). All 
 
 # Disaster & Event Restrictions (Cities: Skylines II)
 
-Switch off the events you do not want. One checkbox each, nothing else.
+A simple quality-of-life mod for peace of mind while you build: no more tornado tearing down what you have just finished. Switch off the events you do not want. One checkbox each, nothing else.
 
 Natural events:
 - **Hail storms**
