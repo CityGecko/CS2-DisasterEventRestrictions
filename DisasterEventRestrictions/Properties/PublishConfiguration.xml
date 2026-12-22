@@ -10,39 +10,46 @@
 	<LongDescription>
 Tired of the next tornado? A simple quality-of-life mod for peace of mind while you build: no more tornado tearing down what you have just finished. Switch off the events you do not want. One checkbox each, nothing else.
 
-Natural events
+## Natural events
+
 - Hail storms
 - Thunderstorms: lightning strikes and the fires they cause. Rain and clouds stay.
 - Tornadoes
 - Forest fires
 
-City events
+## City events
+
 - Building fires
 - Car accidents
 
-How it works
+## How it works
+
 - Open the options of the game and choose Disaster &amp; Event Restrictions. There is no button in the city.
 - Ticked: as in the game. Not ticked: it no longer happens at random. After installing, everything is ticked, so untick what you do not want.
 - It works at once. A hail storm, thunderstorm or tornado that is already running ends. If the game is paused, this happens as soon as it continues.
 - The switches apply to all your cities.
 
-Good to know
+## Good to know
+
 - Fires and accidents that are already there are dealt with as usual. Damage that is already done stays.
 - Fires can still have other causes: lightning strikes can start them, and burning buildings or trees can set others on fire. Hail storms and tornadoes can still cause accidents. Switch those off too if you want none of it.
 - Without building fires the game gets easier, the fire service has little to do.
 - Floods and tsunamis are not covered.
 
-FAQ
+## FAQ
+
 - What about the game's own option "Natural Disasters"? It switches off hail storms, tornadoes and forest fires only together, and does not stop lightning strikes. Here you choose each one. If the game's option is off, those three stay off, whatever is ticked here.
 - Can I remove the mod? Yes, at any time. Nothing is saved in the city.
 - Can I still start a tornado on purpose with another mod? Yes, it is left alone.
 - How do I see that it works? While hail storms, thunderstorms or tornadoes are switched off, the mod log shows an estimate of how many would have come. Open it in the options under Support.
 
-Languages
+## Languages
 
 All languages of the game and more, 23 in total. Most translations were made with the help of AI, corrections are welcome.
 
-Source code: GitHub, GNU General Public License v3 or later.
+​
+
+Source code: [GitHub](https://github.com/CityGecko/CS2-DisasterEventRestrictions), GNU General Public License v3 or later.
 
 AI Disclaimer: With release of Disaster &amp; Event Restrictions 1.0.0, parts of this mod have been co-authored by Anthropic Claude. All commits are reviewed, confirmed and tested by myself on my own machine/in my local environment. The preview images were drawn with Microsoft Copilot.
 	</LongDescription>
