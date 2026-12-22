@@ -1,6 +1,6 @@
 <Publish>
 	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
-	<ModId Value="" />
+	<ModId Value="173482" />
 	<!--Name of the mod to display to players-->
 	<DisplayName Value="Disaster &amp; Event Restrictions" />
 	<!--Short description of the mod-->
@@ -39,6 +39,7 @@ FAQ
 - How do I see that it works? While hail storms, thunderstorms or tornadoes are switched off, the mod log shows an estimate of how many would have come. Open it in the options under Support.
 
 Languages
+
 All languages of the game and more, 23 in total. Most translations were made with the help of AI, corrections are welcome.
 
 Source code: GitHub, GNU General Public License v3 or later.
@@ -48,19 +49,14 @@ AI Disclaimer: With release of Disaster &amp; Event Restrictions 1.0.0, parts of
 	<!--Thumbnail-->
 	<Thumbnail Value="Properties/Thumbnail.png" />
 	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="../Artwork/Screenshots/00-preview.jpg" />
 	<Screenshot Value="../Artwork/Screenshots/01-options.jpg" />
 	<!--Tag, can be set multiple times-->
-	<Tag Value="" />
-	<!--Link to the forum post where the mod can be discussed-->
-	<ForumLink Value="" />
+	<Tag Value="Code Mod" />
 	<!--Version of the mod-->
 	<ModVersion Value="1.0.0" />
 	<!--Recommended version of the base game to use the mod-->
 	<GameVersion Value="1.7.*" />
-	<!--Dependency for the mod, can be set multiple times-->
-	<Dependency Id="" />
-	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
-	<RequiredDLC Value="" />
 	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
 	<ChangeLog>
 First release.

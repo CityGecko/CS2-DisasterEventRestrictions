@@ -5,6 +5,8 @@ Parts of this mod were developed with the help of AI (Claude by Anthropic). All 
 
 A simple quality-of-life mod for peace of mind while you build: no more tornado tearing down what you have just finished. Switch off the events you do not want. One checkbox each, nothing else.
 
+Download: [Paradox Mods](https://mods.paradoxplaza.com/mods/173482/Windows)
+
 Natural events:
 - **Hail storms**
 - **Thunderstorms:** lightning strikes and the fires they cause. Rain and clouds stay.
